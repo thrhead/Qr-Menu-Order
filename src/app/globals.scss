@@ -1,0 +1,65 @@
+@import 'xtreme-ui/styles';
+@import 'react-toastify/dist/ReactToastify.css';
+@import '../utils/styles/templates/ripple';
+@import '../utils/styles/templates/rupee';
+@import '../utils/styles/templates/shake';
+
+html {
+	padding: 0; margin: 0;
+	overflow-x: hidden;
+	* {
+		font-family: var(--montserrat);
+	}
+
+	--boxShadowInset: inset 0 0 8px rgb(150 150 150 / 15%);
+	--colorBackdropPrimary: rgb(0 0 0 / 70%);
+	--boxShadowGlowActive: 0 0 0 transparent;
+}
+
+body {
+	width: 100dvw; height: 100dvh;
+	padding: 0; margin: 0;
+	overflow-x: hidden;
+}
+
+@keyframes floatUp {
+	0% {
+		transform: translateY(20px);
+		opacity: 0;
+	}
+
+	100% {
+		transform: translateY(0);
+		opacity: 1;
+	}
+}:root {
+}
+
+html, body, :root, .light, .dark, .auto {
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" !important;
+}
+
+html, body, :root, .light, .dark, .auto {
+  --colorBackgroundPrimary: #FFFFFF !important;
+  --colorBackgroundSecondary: #F1F3F5 !important;
+  --colorBackgroundTertiary: #DEE2E6 !important;
+  --colorContentPrimary: #212529 !important;
+  --colorContentSecondary: #495057 !important;
+  --colorContentTertiary: #868E96 !important;
+  --colorBrandPrimary: 217, 91%, 60% !important; /* blue-500 */
+}
+
+/* Base resets for the Professional Polish theme */
+body {
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" !important;
+  background-color: #F1F3F5 !important;
+}
+
+.ordersCard .content {
+  border: 1px solid #DEE2E6 !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important; /* Tailwind shadow-sm */
+  border-radius: 0.25rem !important; /* Tailwind rounded */
+}
